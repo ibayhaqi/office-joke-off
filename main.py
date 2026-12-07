@@ -9,8 +9,8 @@ import os
 import sys
 
 JOKE = (
-    "Our stand-up ran so long that when my manager asked for blockers, "
-    "my only blocker was the stand-up."
+    "The office fridge has a cleaning rota, a sign-up sheet, and one "
+    "container so old it now has direct reports."
 )
 
 
