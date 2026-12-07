@@ -38,3 +38,12 @@ lelucon klise kantor kalah dari yang punya belokan mengejutkan.
 - Iterasi 1: kandidat 1 aktif di main.py.
 - Iterasi 2: kandidat 2 dipilih sebagai final (orisinalitas lebih kuat),
   ditambah README resmi, tes, dan catatan.
+
+## Maturation pass (2026-12-08, before round 2)
+
+Critique of the submitted fridge joke against the judge criteria (plainly office life; genuine laugh/surprising turn; originality; clarity in one read; economy): the joke is strong and original; its only soft spot is economy — "has a cleaning rota, a sign-up sheet, and one container so old it now has direct reports" spends two list items before the turn. Two sharpened candidates prepared:
+
+- **Fridge, tightened (98 chars):** "Our office fridge has a cleaning rota, a sign-up sheet, and one container so old it has direct reports." (drops "now", gains "Our" for instant office grounding)
+- **Printer, sharpened (129 chars):** "The office printer only jams for people with 'chief' in their title, which is the closest thing we have to a performance review." (fresh turn: the jam as the company's only honest feedback system)
+
+If round 2 ranks the fridge joke outside the top 5, propose the tightened fridge first (same proven turn, better economy), then the printer joke as the bolder switch. Any revision still needs Imam's approval before submission.
