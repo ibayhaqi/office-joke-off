@@ -10,7 +10,7 @@ import sys
 
 JOKE = (
     "The office fridge has a cleaning rota, a sign-up sheet, and one "
-    "container so old it now has direct reports."
+    "container so old it has direct reports."
 )
 
 
@@ -23,6 +23,15 @@ def validate(text):
         raise ValueError("joke must be under 200 characters")
     if text.count(".") != 1 or not text.endswith("."):
         raise ValueError("joke must be exactly one sentence ending in a period")
+    if not text[0].isupper():
+        raise ValueError("joke must start with a capital letter")
+    lowered = text.lower()
+    if "fridge" not in lowered:
+        raise ValueError("joke must mention the office fridge")
+    if "direct reports" not in lowered:
+        raise ValueError("joke must keep the direct reports turn")
+    if " now " in lowered:
+        raise ValueError("tightened revision must not use the padded 'now' variant")
 
 
 def main():

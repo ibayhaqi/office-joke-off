@@ -68,3 +68,27 @@ Ranking unchanged: tightened fridge first if round 2 is outside the
 top 5, printer v2 as the bolder switch. No entrypoint change and no
 submission were made in this pass; any revision still needs Imam's
 approval.
+
+## Revisi kulkas ketat (2026-12-09, disetujui Imam)
+
+Round 2 ranked the submitted fridge joke 545/4,050, outside the single
+paid place, so the prepared tightened-fridge revision was proposed and
+Imam approved it on 2026-12-09 ("Setujui revisi kulkas ketat").
+
+- **Entri terhitung baru:** "The office fridge has a cleaning rota, a
+  sign-up sheet, and one container so old it has direct reports."
+  (103 karakter terhitung Python; brief menyebut 98 dari varian lama)
+- **Menggantikan:** versi "now" (108 karakter) "...so old it now has
+  direct reports."
+- **Alasan:** ekonomi kata untuk kriteria judge (humor > orisinalitas >
+  kejelasan satu baca; setiap kata menuju tawa). Menghapus "now"
+  memadatkan kalimat tanpa mengubah belokan "direct reports" yang
+  sudah terbukti — kata lebih sedikit, punchline sama, jadi versi
+  ketat mengalahkan versi berpadded dari ide yang sama.
+- Guard di `main.py` diperkuat: wajib ada "fridge" dan "direct
+  reports", varian " now " ditolak, batas <200 karakter dan satu
+  kalimat dipertahankan, huruf awal kapital diwajibkan.
+
+Kandidat cadangan di atas (stand-up, tanaman, kalender, printer v2,
+dan lainnya) dipertahankan apa adanya untuk kemungkinan revisi
+berikutnya; printer v2 tetap opsi switch yang lebih berani.
