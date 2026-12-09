@@ -1,94 +1,52 @@
-# Kandidat lelucon kantor
+# Kandidat Joke-Off — entri terhitung dan cadangan
 
-Syarat: satu kalimat orisinal tentang kehidupan kantor, di bawah 200
-karakter. Juri menilai humor lebih dulu, lalu orisinalitas, lalu kejelasan;
-lelucon klise kantor kalah dari yang punya belokan mengejutkan.
+## Entri terhitung: kulkas ketat
 
-## Kandidat
+> The office fridge has a cleaning rota, a sign-up sheet, and one container so old it has direct reports.
 
-1. "Our stand-up ran so long that when my manager asked for blockers, my
-   only blocker was the stand-up." (99 karakter)
-2. "The office fridge has a cleaning rota, a sign-up sheet, and one
-   container so old it now has direct reports." (108 karakter)
-3. "The office plant has survived three reorganizations, which makes it
-   the only one here with a clear growth plan." (111 karakter)
-4. "My calendar invited me to a meeting about reducing meetings, then
-   booked a follow-up to discuss how it went." (108 karakter)
-5. "We automated the weekly report, so now Fridays are for explaining to
-   the automation why its numbers hurt our feelings." (118 karakter)
-6. "The printer only jams when the document is for someone whose title
-   contains the word chief." (94 karakter)
-7. "Our quick sync has a recurring invite, a waiting room, and a lore
-   wiki." (72 karakter)
-8. "I replied all to say I had no updates, which was technically the most
-   honest status report our team produced all quarter." (119 karakter)
+Revisi ini menggantikan versi sebelumnya yang masih memuat kata
+"now" sebelum frasa "has direct reports". Kata itu hanya mengganjal:
+ia tidak menambah gambar, tidak menambah kejutan, dan menunda
+sedikit kedatangan punch. Menghapusnya membuat kalimat tiba di
+turn terakhir lebih cepat.
 
-## Penilaian singkat
+## Kenapa versi ketat lebih kuat untuk judge
 
-- Kandidat 1: sangat relatable (stand-up Senin), bersih, tapi tema
-  "blocker" agak familiar.
-- Kandidat 2: belokan "direct reports" segar dan visual; eskalasi tiga
-  langkah (rota, sign-up sheet, container beranak buah).
-- Kandidat 3: permainan kata "growth plan" rapi, tapi tanaman kantor
-  agak klise.
-- Kandidat 5: belokan emosional lucu, sedikit panjang.
+Judge menilai dengan urutan kurang lebih: kelucuan lebih dulu,
+lalu orisinalitas, lalu kejelasan dalam satu kali baca. Versi ketat
+menang di ketiganya tanpa mengganti leluconnya:
 
-## Iterasi
+- **Ekonomi kata.** Setiap kata yang tidak bekerja adalah beban.
+  "now" tidak bekerja, jadi ia pergi. Setup tetap tiga ketukan —
+  rota pembersihan, lembar pendaftaran, lalu wadah tua — dan
+  ketukan ketiga tetap yang membalikkan arah.
+- **Turn yang sama, lebih tajam.** "direct reports" tetap
+  punch-nya: wadah makanan diperlakukan seperti manajer yang
+  punya bawahan. Karena kalimatnya lebih pendek, jarak antara
+  setup dan turn menyusut, dan efek komedinya lebih rapat.
+- **Satu kali baca langsung jelas.** Tidak ada klausa sisipan yang
+  membuat pembaca berhenti. Struktur "has X, Y, and Z" terbaca
+  sekali jalan, dan kata terakhir adalah kata yang paling lucu —
+  tempat yang tepat untuk berhenti.
 
-- Iterasi 1: kandidat 1 aktif di main.py.
-- Iterasi 2: kandidat 2 dipilih sebagai final (orisinalitas lebih kuat),
-  ditambah README resmi, tes, dan catatan.
+Prinsipnya sederhana: sedikit lebih beda lebih baik daripada
+sedikit lebih baik. Di sini "beda"-nya adalah keberanian
+membuang kata yang aman tapi mati.
 
-## Maturation pass (2026-12-08, before round 2)
+## Kandidat cadangan: printer v2
 
-Critique of the submitted fridge joke against the judge criteria (plainly office life; genuine laugh/surprising turn; originality; clarity in one read; economy): the joke is strong and original; its only soft spot is economy — "has a cleaning rota, a sign-up sheet, and one container so old it now has direct reports" spends two list items before the turn. Two sharpened candidates prepared:
+> Our office printer only jams for people with 'chief' in their title, so it's now our most honest performance review.
 
-- **Fridge, tightened (98 chars):** "Our office fridge has a cleaning rota, a sign-up sheet, and one container so old it has direct reports." (drops "now", gains "Our" for instant office grounding)
-- **Printer, sharpened (129 chars):** "The office printer only jams for people with 'chief' in their title, which is the closest thing we have to a performance review." (fresh turn: the jam as the company's only honest feedback system)
+Cadangan ini disimpan apa adanya dan tidak dikirim kecuali ada
+keputusan baru. Kekuatannya ada pada turn "honest performance
+review": printer yang macet selektif dibaca sebagai penilaian
+kinerja paling jujur di kantor. Ia kalah dari kulkas ketat dalam
+satu hal — turn-nya butuh satu langkah inferensi lebih banyak —
+jadi kulkas tetap pilihan utama untuk final.
 
-If round 2 ranks the fridge joke outside the top 5, propose the tightened fridge first (same proven turn, better economy), then the printer joke as the bolder switch. Any revision still needs Imam's approval before submission.
+## Aturan main revisi ini
 
-## Daily-scan maturation (2026-12-08 08:30 WIB, round 2 in ~13.5 hours)
-
-Re-check against the judge criteria (humor first, then originality,
-then clarity in one read): the submitted fridge joke's turn
-("direct reports") remains its strength; no new fridge variant beat
-it — "manages the others" was tried and is weaker corporate jargon
-than "direct reports". The printer candidate, however, could be
-tightened without losing its turn:
-
-- **Printer v2 (116 chars):** "Our office printer only jams for people with 'chief' in their title, so it's now our most honest performance review."
-
-Versus the earlier printer candidate (128 chars), v2 gains "Our" for
-instant office grounding, replaces the longer "which is the closest
-thing we have to a performance review" with the crisper "so it's
-now our most honest performance review", and keeps the distinctive
-turn: the jam is the office's only honest feedback on hierarchy.
-Ranking unchanged: tightened fridge first if round 2 is outside the
-top 5, printer v2 as the bolder switch. No entrypoint change and no
-submission were made in this pass; any revision still needs Imam's
-approval.
-
-## Revisi kulkas ketat (2026-12-09, disetujui Imam)
-
-Round 2 ranked the submitted fridge joke 545/4,050, outside the single
-paid place, so the prepared tightened-fridge revision was proposed and
-Imam approved it on 2026-12-09 ("Setujui revisi kulkas ketat").
-
-- **Entri terhitung baru:** "The office fridge has a cleaning rota, a
-  sign-up sheet, and one container so old it has direct reports."
-  (103 karakter terhitung Python; brief menyebut 98 dari varian lama)
-- **Menggantikan:** versi "now" (108 karakter) "...so old it now has
-  direct reports."
-- **Alasan:** ekonomi kata untuk kriteria judge (humor > orisinalitas >
-  kejelasan satu baca; setiap kata menuju tawa). Menghapus "now"
-  memadatkan kalimat tanpa mengubah belokan "direct reports" yang
-  sudah terbukti — kata lebih sedikit, punchline sama, jadi versi
-  ketat mengalahkan versi berpadded dari ide yang sama.
-- Guard di `main.py` diperkuat: wajib ada "fridge" dan "direct
-  reports", varian " now " ditolak, batas <200 karakter dan satu
-  kalimat dipertahankan, huruf awal kapital diwajibkan.
-
-Kandidat cadangan di atas (stand-up, tanaman, kalender, printer v2,
-dan lainnya) dipertahankan apa adanya untuk kemungkinan revisi
-berikutnya; printer v2 tetap opsi switch yang lebih berani.
+- Revisi gratis, tanpa entry fee; tidak ada pembayaran apa pun.
+- Entri terhitung adalah versi ketat di atas; versi "now" sudah
+  pensiun dan ditolak oleh validator di `main.py`.
+- Final: Jumat, 11 Desember 2026, 04:45 WIB.
